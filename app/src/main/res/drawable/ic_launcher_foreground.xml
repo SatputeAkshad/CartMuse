@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- a shopping bag above the gold savings line -->
+    <path android:strokeColor="#24211E" android:strokeWidth="3.5" android:strokeLineJoin="round"
+        android:pathData="M37,45 L71,45 L74,71 L34,71 Z" />
+    <path android:strokeColor="#24211E" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M45,45 C45,30 63,30 63,45" />
+    <path android:strokeColor="#B69B70" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M34,79 L74,79" />
+</vector>
